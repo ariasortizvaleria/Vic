@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dear Vic</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f6f1e7; /* cream white */
+            font-family: "Courier New", Courier, monospace; /* typewriter style */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .window {
+            background: #fffaf2;
+            width: 420px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.15);
+            overflow: hidden;
+            border: 1px solid #d9d2c7;
+        }
+
+        .top-bar {
+            background: #e0d7c9;
+            padding: 8px;
+            display: flex;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .dot.red { background: #ff5f56; }
+        .dot.yellow { background: #ffbd2e; }
+        .dot.green { background: #27c93f; }
+
+        .content {
+            padding: 30px;
+            text-align: center;
+            font-size: 1.3rem;
+            position: relative;
+        }
+
+        .heart {
+            width: 18px;
+            height: 18px;
+            background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHJlY3QgeD0iNCIgeT0iMiIgd2lkdGg9IjQiIGhlaWdodD0iNCIgZmlsbD0iI2ZmMDAwMCIvPjxyZWN0IHg9IjgiIHk9IjIiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNmZjAwMDAiLz48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmYwMDAwIi8+PHJlY3QgeD0iNiIgeT0iNCIgd2lkdGg9IjQiIGhlaWdodD0iNCIgZmlsbD0iI2ZmMDAwMCIvPjxyZWN0IHg9IjEwIiB5PSI0IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmYwMDAwIi8+PHJlY3QgeD0iNCIgeT0iNiIgd2lkdGg9IjgiIGhlaWdodD0iNCIgZmlsbD0iI2ZmMDAwMCIvPjxyZWN0IHg9IjYiIHk9IjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNmZjAwMDAiLz48L3N2Zz4=");
+            background-size: cover;
+            display: inline-block;
+            margin: 0 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="window">
+        <div class="top-bar">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+        </div>
+
+        <div class="content">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+
+            <p>Dear, Vic.<br>
+            I feel love toward you.</p>
+
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+    </div>
+
+</body>
+</html>
